@@ -174,6 +174,7 @@ export default defineConfig({
           { text: 'Overview', link: '/ecosystem' },
           { text: 'chanx', link: 'https://github.com/chanx-dev/chanx' },
           { text: 'chanx-go', link: 'https://go.chanx.dev/' },
+          { text: 'chanx-rs', link: 'https://rs.chanx.dev/' },
           { text: 'chanx-kit', link: 'https://kit.chanx.dev/' },
         ],
       },

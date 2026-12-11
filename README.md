@@ -174,6 +174,8 @@ Every package's major version follows chanx's: 2.x speaks the chanx 2 protocol, 
   FastAPI.
 - [chanx-go](https://go.chanx.dev/): the Go implementation, servers and a typed client
   generator, on the same protocol and Redis layer.
+- [chanx-rs](https://rs.chanx.dev/): the Rust implementation, servers and a typed client
+  generator, on the same protocol and Redis layer.
 - [chanx-kit](https://kit.chanx.dev/): WebSocket components for chanx,
   such as notifications, chat and presence, copied into your project in one command.
 

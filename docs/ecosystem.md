@@ -22,6 +22,13 @@ as a struct of handler methods, on net/http, gin, echo or Fiber. It emits the sa
 document, so `@chanx-js/codegen` generates clients for a Go server unchanged, and Go, Node
 and Python servers can share one Redis.
 
+## chanx-rs
+
+[chanx-rs](https://rs.chanx.dev/) is the Rust implementation: messages as structs, a
+consumer as an `impl` block of handler methods, on axum, actix-web, warp, poem, salvo,
+Rocket or hyper. It emits the same AsyncAPI document too, so `@chanx-js/codegen` generates
+clients for a Rust server unchanged, and it can share the same Redis.
+
 ## chanx-kit
 
 [chanx-kit](https://kit.chanx.dev/) is a set of WebSocket components
