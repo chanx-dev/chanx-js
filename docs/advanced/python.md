@@ -16,7 +16,8 @@ npx chanx-codegen https://api.example.com/asyncapi.json
 
 The generated channels, topics and heartbeat work the same. Two version notes: plain
 channel `request()` needs chanx 2.11.2 or later, the first release to echo the `ref` on
-replies, and a 2.x client works with any 2.x server.
+replies, and a client works with any server of the same contract, the hundreds of the
+major version: 2.x and 2xx are both contract 2. See [Versions](/design#versions).
 
 ## Node and Python servers on one Redis
 

@@ -72,9 +72,10 @@ talks to a Python server, and Node and Python servers share one Redis.
 
 ## Versions
 
-Every package's major version follows chanx's: 2.x speaks the chanx 2 protocol, so any
-2.x client works with any 2.x server, Node or Python. Within a major, each package has its
-own minor and patch releases; see the [changelog](/reference/changelog).
+A version's major carries the chanx contract in its hundreds: 201 is contract 2, API 1.
+Any 2xx client works with any 2xx server, in Node, Python, Go or Rust. The last two digits
+count a package's own breaking releases, and each package has its own; see
+[Versions](/design#versions) and the [changelog](/reference/changelog).
 
 ## Next
 

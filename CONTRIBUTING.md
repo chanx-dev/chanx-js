@@ -110,11 +110,23 @@ the Actions tab.
 
 ### Versions
 
-A package's major version follows chanx's: chanx-js 2.x speaks the chanx 2 protocol, so
-any 2.x client works with any 2.x server, Node or Python. A new chanx major is a new
-major for every package, and nothing else is. Within a major, each package versions on
-its own, and packages depend on each other by caret range, so a server fix reaches
-`@chanx-js/nestjs` users without a Nest release.
+The major version is `contract * 100 + api`: 201 is chanx contract 2, API 1
+([how versions work](https://chanx.dev/#versions)). Each package versions on its own, and
+packages depend on each other by caret range.
+
+| Change                                                  | Changeset | Result from 201.4.2 |
+| ------------------------------------------------------- | --------- | ------------------- |
+| A fix                                                   | `patch`   | 201.4.3             |
+| A feature, or a wire addition older peers ignore safely | `minor`   | 201.5.0             |
+| A breaking change to the package's API                  | `major`   | 202.0.0             |
+
+A `major` of `@chanx-js/server` or `@chanx-js/layers` leaves the caret range of the
+packages that depend on it, so Changesets releases those too, as a patch.
+
+`pnpm check:versions` runs in `pnpm version-packages` and `pnpm release`, and refuses a
+major ending in 00. A new contract is not a changeset: it is released by every
+implementation together ([how](https://chanx.dev/#versions)), here by setting each version
+to `301.0.0` by hand and committing as `chore: version packages`.
 
 ## Adding a package
 

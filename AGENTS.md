@@ -120,8 +120,10 @@ for (const handler of [...handlers]) safely(handler, message);
   `fix(codegen): ...`, `docs: ...`, `test: ...`, `ci: ...`. Imperative, lowercase,
   describes the change for a user.
 - A change a user of a published package would notice adds a changeset
-  (`pnpm changeset`): which packages, `patch` or `minor`, and one line for their
-  changelogs. Never `major`: majors follow chanx's (see docs/design.md).
+  (`pnpm changeset`): which packages, `patch`, `minor` or `major`, and one line for their
+  changelogs. `major` is for a breaking change to that package's API and moves 201 to
+  202; prefer deprecating and adding. The hundreds of the major are the chanx contract
+  and never come from a changeset (see docs/design.md, "Versions").
 - A release is `pnpm version-packages` (it commits), then a push; do not edit versions or
   `CHANGELOG.md` files by hand.
 

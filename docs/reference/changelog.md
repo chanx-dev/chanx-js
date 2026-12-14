@@ -8,8 +8,9 @@ import { data as changelogs } from './changelog.data.ts';
 
 # Changelog
 
-Each package has its own version and changelog. Majors follow chanx's: every 2.x package
-speaks the chanx 2 protocol, so any 2.x client works with any 2.x server. Releases are
+Each package has its own version and changelog. The hundreds of a major are the chanx
+contract: every 2xx package, and every 2.x one before it, speaks contract 2, so any of
+those clients works with any of those servers. See [Versions](/design#versions). Releases are
 also on [GitHub](https://github.com/chanx-dev/chanx-js/releases).
 
 ## @chanx-js/server

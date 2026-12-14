@@ -59,6 +59,13 @@ export default tseslint.config(
     languageOptions: { globals: { console: 'readonly' } },
   },
   {
+    // Plain JavaScript run by Node, outside the TypeScript projects.
+    files: ['scripts/**/*.mjs'],
+    languageOptions: {
+      globals: { console: 'readonly', process: 'readonly', URL: 'readonly' },
+    },
+  },
+  {
     // React-only. The other bindings expose functions named `useChannel` too, and a
     // Vue `setup()` calling one is not a React hook violation.
     files: ['packages/client/src/react/**', '**/*.tsx'],

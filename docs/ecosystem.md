@@ -13,7 +13,8 @@ side.
 - A chanx-js client talks to a chanx server: generate it from the server's AsyncAPI.
 - A chanx-js server and a chanx server share one Redis. See
   [Python and Node together](/advanced/python).
-- Majors move together: chanx-js 2.x speaks the chanx 2 protocol.
+- Contracts move together: a 2xx version of chanx-js speaks the same contract as a 2xx
+  version of chanx. See [Versions](/design#versions).
 
 ## chanx-go
 

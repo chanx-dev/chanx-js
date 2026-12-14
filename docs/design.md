@@ -46,12 +46,16 @@ same as from the Python sandbox's schema.
 
 ## Versions
 
-The major version follows chanx's, which makes it say something a user can rely on:
-chanx-js 2.x speaks the chanx 2 protocol, so any 2.x client works with any 2.x server, Node
-or Python. Within a major, each package versions on its own with
+The major version is `contract * 100 + api`: 201 is chanx contract 2, API 1. Packages with
+the same contract work together, in any language, and the API number counts a package's
+own breaking releases. `^201.0.0`, what `npm install` writes, stays on one API. Versions
+below 100, such as 2.4.1, are contract 2 as well. [chanx.dev](https://chanx.dev/#versions)
+explains the scheme.
+
+Each package versions on its own with
 [Changesets](https://github.com/changesets/changesets): a release bumps only the packages
 that changed, each with its own changelog, and packages depend on each other by caret
-range (`^2.0.0`), so a fix to the server reaches `@chanx-js/nestjs` users without a Nest
+range (`^201.0.0`), so a fix to the server reaches `@chanx-js/nestjs` users without a Nest
 release. Everything up to 2.0.0 shipped in lockstep; the root `CHANGELOG.md` keeps that
 history.
 
