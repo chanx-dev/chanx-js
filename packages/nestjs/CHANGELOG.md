@@ -1,5 +1,11 @@
 # @chanx-js/nestjs
 
+## 201.0.0
+
+### Major Changes
+
+- No code changes since 2.2.0. The version now carries the chanx contract in the hundreds of the major: 201 is contract 2, API 1. Any package whose major starts with 2 works with any other, in any language. See [chanx.dev](https://chanx.dev/#versions).
+
 ## 2.2.0
 
 ### Minor Changes
